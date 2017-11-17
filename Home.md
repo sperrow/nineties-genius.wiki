@@ -1,4 +1,4 @@
-Welcome to the genius wiki!
+Welcome to the 90s Genius wiki!
 
 + [MVP List](MVP-List)
 + [Database Schema](Database-Schema)
