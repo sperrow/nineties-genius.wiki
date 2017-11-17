@@ -39,6 +39,14 @@
 + `PATCH /api/annotation/:id` - edit a annotation
 + `DELETE /api/annotation/:id` - remove a annotation
 
-### `likes`
-+ `POST /api/likes` - like a track
-+ `DELETE /api/likes` - unlike a track
+### `track_likes`
++ `POST /api/track_likes` - like a track
++ `DELETE /api/track_likes` - unlike a track
+
+### `comment_likes`
++ `POST /api/comment_likes` - like a comment
++ `DELETE /api/comment_likes` - unlike a comment
+
+### `annotation_likes`
++ `POST /api/annotation_likes` - like an annotation
++ `DELETE /api/annotation_likes` - unlike an annotation
