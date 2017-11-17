@@ -10,7 +10,6 @@
 + `/tracks/:trackId` - track show
 + `/tracks/:trackId/edit` - update a track
 + `/tracks/:trackId/comment/new` - create a comment
-+ `/tracks/:trackId/comment/edit` - update a comment
 + `/tracks/:trackId/annotation/new` - create an annotation
 + `/tracks/:trackId/annotation/edit` - update an annotation
 
