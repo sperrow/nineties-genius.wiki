@@ -6,6 +6,10 @@
   + `MainPage` (all other Components are rendered inside here)
   + `Footer`
 
+## Signup Form
++ `SignupFormContainer`
+  + `SignupForm`
+
 ## Session Form
 + `SessionFormContainer`
   + `SessionForm`
@@ -20,22 +24,40 @@
 
 ---
 
-## Story Show
-+ `StoryShowContainer`
-  + `StoryShow`
-
----
-
-## Song Show
-+ `SongShowContainer`
-  + `SongShow`
+## Track Show
++ `TrackShowContainer`
+  + `TrackShow`
     + `AnnotationShow`
 
 ---
 
-## Song Form
-+ `SongFormContainer`
-  + `SongForm`
+## Track Form
++ `TrackFormContainer`
+  + `TrackForm`
+
+---
+
+## Album Show
++ `AlbumShowContainer`
+  + `AlbumShow`
+
+---
+
+## Album Form
++ `AlbumFormContainer`
+  + `AlbumForm`
+
+---
+
+## Artist Show
++ `ArtistShowContainer`
+  + `ArtistShow`
+
+---
+
+## Artist Form
++ `ArtistFormContainer`
+  + `ArtistForm`
 
 ---
 
@@ -45,7 +67,13 @@
 
 ---
 
-## Song Search
-+ `SongSearchIndexContainer`
-  + `SongSearchIndex`
-    + `SongSearchIndexItem`
+## Comment Form
++ `CommentFormContainer`
+  + `CommentForm`
+
+---
+
+## Track Search
++ `TrackSearchIndexContainer`
+  + `TrackSearchIndex`
+    + `TrackSearchIndexItem`
