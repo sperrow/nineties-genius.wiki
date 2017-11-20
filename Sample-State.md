@@ -1,3 +1,4 @@
+
 ```js
 {
   entities: {
@@ -7,6 +8,8 @@
         title: "song one",
         body: "these are the lyrics",
         author_id: 11,
+        artist_id: 2,
+        album_id: 2,
         likes: 12
       },
       2: {
@@ -14,6 +17,8 @@
         title: "song two",
         body: "these are the lyrics",
         author_id: 25,
+        artist_id: 4,
+        album_id: 3,
         likes: 45,
         current_user_likes: true
       },
@@ -22,8 +27,47 @@
         title: "song three",
         body: "these are the lyrics",
         author_id: 25,
+        artist_id: 12,
+        album_id: 4,
         likes: 16,
         current_user_likes: true
+      }
+    },
+    albums: {
+      1: {
+        id: 1,
+        title: "Album one",
+        author_id: 11,
+        artist_id: 2
+      },
+      2: {
+        id: 2,
+        title: "Album two",
+        author_id: 3,
+        artist_id: 12
+      },
+      3: {
+        id: 3,
+        title: "Album three",
+        author_id: 5,
+        artist_id: 3
+      }
+    },
+    artists: {
+      1: {
+        id: 1,
+        title: "Artist one",
+        author_id: 1
+      },
+      2: {
+        id: 2,
+        title: "Artist two",
+        author_id: 33
+      },
+      3: {
+        id: 3,
+        title: "Artist three",
+        author_id: 4
       }
     },
     users: {
@@ -47,16 +91,28 @@
       3: {
         id: 3,
         author_id: 13,
-        track_id: 3,
+        referent_id: 3,
         body: "this is an annotation",
         upvotes: 20
       },
       5: {
         id: 5,
         author_id: 1,
-        track_id: 2,
+        referent_id: 2,
         body: "this is an annotation",
         upvotes: 67
+      }
+    },
+    referents: {
+      3: {
+        id: 3,
+        track_id: 1,
+        fragment: "this is a referent text"
+      },
+      5: {
+        id: 5,
+        track_id: 3,
+        fragment: "this is a referent text"
       }
     },
     comments: {
