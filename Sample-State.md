@@ -38,19 +38,22 @@
         id: 1,
         title: "Album one",
         author_id: 11,
-        artist_id: 2
+        artist_id: 2,
+        release_date: "datetime"
       },
       2: {
         id: 2,
         title: "Album two",
         author_id: 3,
-        artist_id: 12
+        artist_id: 12,
+        release_date: "datetime"
       },
       3: {
         id: 3,
         title: "Album three",
         author_id: 5,
-        artist_id: 3
+        artist_id: 3,
+        release_date: "datetime"
       }
     },
     artists: {
