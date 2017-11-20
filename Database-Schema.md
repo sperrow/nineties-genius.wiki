@@ -32,6 +32,7 @@
 | author_id | integer | not null |
 | title | string | not null, indexed |
 | artist_id | integer | not null, indexed |
+| release_date | datetime | not null |
 
 ## Artists
 | column name | data type | details |
