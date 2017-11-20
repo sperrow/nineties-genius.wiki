@@ -28,6 +28,7 @@
 + `TrackShowContainer`
   + `TrackShow`
     + `AnnotationShow`
+    + `CommentsShow`
 
 ---
 
