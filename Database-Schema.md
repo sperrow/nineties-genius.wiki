@@ -38,7 +38,7 @@
 | ----------- |:---------:| -------:|
 | id | integer | not null, primary key |
 | author_id | integer | not null |
-| name | string | not null, indexed |
+| name | string | not null, indexed, unique |
 
 ## Comments
 | column name | data type | details |
