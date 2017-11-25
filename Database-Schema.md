@@ -22,7 +22,8 @@
 | title | string | not null, indexed |
 | lyrics | text | not null |
 | artist_id | integer | not null |
-| album_id | integer | not null |
+| album_id | integer | |
+| track_number | integer | |
 
 ## Albums
 | column name | data type | details |
