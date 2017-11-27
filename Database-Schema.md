@@ -31,6 +31,7 @@
 | id | integer | not null, primary key |
 | author_id | integer | not null |
 | title | string | not null, indexed |
+| img_url | string | |
 | artist_id | integer | not null, indexed |
 | release_date | datetime | not null |
 
@@ -40,6 +41,7 @@
 | id | integer | not null, primary key |
 | author_id | integer | not null |
 | name | string | not null, indexed, unique |
+| img_url | string | |
 
 ## Comments
 | column name | data type | details |
