@@ -49,6 +49,8 @@
 | id | integer | not null, primary key |
 | author_id | integer | not null |
 | body | text | not null, indexed |
+| target_id | integer | not null, indexed |
+| target_type | string | not null |
 
 ## Annotations
 | column name | data type | details |
@@ -70,5 +72,5 @@
 | ----------- |:---------:| -------:|
 | id | integer | not null, primary key |
 | author_id | integer | not null |
-| item_id | integer | not null, indexed |
-| item_type | string | not null |
+| target_id | integer | not null, indexed |
+| target_type | string | not null |
