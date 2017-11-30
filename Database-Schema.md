@@ -67,10 +67,16 @@
 | track_id | integer | not null, indexed |
 | fragment | text | not null |
 
-## Likes
+## CommentLikes
 | column name | data type | details |
 | ----------- |:---------:| -------:|
 | id | integer | not null, primary key |
 | author_id | integer | not null |
-| target_id | integer | not null, indexed |
-| target_type | string | not null |
+| comment_id | integer | not null, indexed |
+
+## AnnotationLikes
+| column name | data type | details |
+| ----------- |:---------:| -------:|
+| id | integer | not null, primary key |
+| author_id | integer | not null |
+| annotation_id | integer | not null, indexed |
