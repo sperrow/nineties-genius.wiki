@@ -13,6 +13,7 @@
 | id | integer | not null, primary key |
 | img_url | string | not null |
 | external_url | string | not null |
+| title | string | not null |
 
 ## Track
 | column name | data type | details |
